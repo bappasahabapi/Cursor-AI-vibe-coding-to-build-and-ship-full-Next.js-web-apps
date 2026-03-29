@@ -1,0 +1,10 @@
+[agent mode] 1.
+/Generate Cursor Rules this project uses shadcn ui for all ui elements. If shadcn ui is not initialized in our project use the following command: 
+npx shadcn@latest init
+
+if a particular component is not installed, use the following command (for example to install the button component):
+npx shadcn@latest add button
+
+
+[agent mode] 2.
+Install shadcn ui into the project
