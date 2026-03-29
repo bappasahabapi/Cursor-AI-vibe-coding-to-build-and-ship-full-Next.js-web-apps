@@ -19,3 +19,17 @@ That's right: the entire app is built by prompting Cursor. No manual coding requ
 - Design clean, accessible, and responsive UIs with Shadcn UI & Tailwind CSS
 - Model and manage relational data using Drizzle ORM and Neon PostgreSQL
 - Deploy and scale full-stack applications with Vercel and environment best practices
+
+You'll also use MCP (Model Context Protocol) to seamlessly connect to your Neon PostgreSQL database and generate seed data, schemas, and queries via Drizzle ORM, all through AI.
+
+### Learn how to:
+
+- Build a full-stack SaaS app from scratch using only Cursor prompts
+- Use Agent Mode and Cursor Rules to drive consistent, secure, and accurate development\
+- Connect to Neon and populate relational data via MCP + Drizzle
+- Implement auth, access control, and Stripe billing with Clerk
+- Build beautiful, accessible UIs using Shadcn UI + Tailwind CSS
+
+Deploy with Vercel using production-ready environment configs
+
+By the end you'll have a fully functional app, "FlashyCardy", and the practical workflow to build real apps with AI. This isn't just about watching code get generated; it's about learning how to think, prompt, and steer AI like a pro developer.
